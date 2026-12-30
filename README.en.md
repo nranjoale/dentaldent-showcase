@@ -62,7 +62,7 @@ DentalDent is a management system for **small dental clinics** (1 to 5 dental ch
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/capturas/agenda-del-dia.png" alt="Reception daily schedule" /><br/><sub><b>Daily schedule.</b> Appointments by dentist, visit status and pending consent signature.</sub></td>
+    <td width="50%"><img src="assets/capturas/agenda-del-dia.png" alt="Reception daily schedule" /><br/><sub><b>Daily schedule.</b> Appointments of each dentist by time, with visit status.</sub></td>
     <td width="50%"><img src="assets/capturas/ficha-paciente-oscuro.png" alt="Patient record in dark mode" /><br/><sub><b>Patient record</b> in dark mode, with next appointments and actions.</sub></td>
   </tr>
   <tr>

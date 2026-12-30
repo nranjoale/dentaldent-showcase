@@ -62,7 +62,7 @@ DentalDent es un sistema de gestión para **clínicas odontológicas pequeñas**
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/capturas/agenda-del-dia.png" alt="Agenda del día de la recepción" /><br/><sub><b>Agenda del día.</b> Citas por odontólogo, estado de la visita y firma pendiente del consentimiento.</sub></td>
+    <td width="50%"><img src="assets/capturas/agenda-del-dia.png" alt="Agenda del día de la recepción" /><br/><sub><b>Agenda del día.</b> Citas de cada odontólogo por horas, con el estado de la visita.</sub></td>
     <td width="50%"><img src="assets/capturas/ficha-paciente-oscuro.png" alt="Ficha del paciente en modo oscuro" /><br/><sub><b>Ficha del paciente</b> en modo oscuro, con sus próximas citas y acciones.</sub></td>
   </tr>
   <tr>
